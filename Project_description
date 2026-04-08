@@ -1,0 +1,5 @@
+Emoly is a beginner-friendly AI-powered web application designed to support mental well-being through personalized and non-judgmental interaction. The platform allows users to take a quick mental wellness quiz without requiring signup, making it easily accessible and user-friendly. Based on the responses, the system provides tailored suggestions to improve emotional health and daily habits.
+
+The project integrates Natural Language Processing (NLP) techniques for sentiment analysis, enabling the application to understand user emotions and provide meaningful feedback. Additionally, Emoly includes an AI-based chatbot feature that acts as a journaling companion, allowing users to express their thoughts and receive supportive responses.
+
+Built using Python and Streamlit, the application focuses on simplicity, accessibility, and real-time interaction. Emoly aims to create a safe digital space where users can regularly check in with their mental health and receive gentle guidance, making it a scalable solution for AI-driven wellness support.
